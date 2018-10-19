@@ -1,3 +1,5 @@
+![unb-logo](https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Webysther_20160322_-_Logo_UnB_%28sem_texto%29.svg/1200px-Webysther_20160322_-_Logo_UnB_%28sem_texto%29.svg.png)
+
 ## Home
 
 * [Home](https://github.com/EngSwCIC/matricula-coordenador/wiki)
