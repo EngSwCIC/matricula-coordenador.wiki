@@ -9,6 +9,11 @@
 * [Planejamento](Sprint0-Planejamento)
 * [Resultados](Sprint0-Resultados)
 
+## Sprint 1
+
+* [Planejamento](Sprint1-Planejamento)
+* [Resultados](Sprint1-Resultados)
+
 ## Sprint N
 
 * [Planejamento](SprintN-Planejamento)
