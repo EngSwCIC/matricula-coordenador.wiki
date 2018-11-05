@@ -15,7 +15,7 @@ Para o aluno, este sistema irá facilitar a entrada na lista sem precisar ter qu
 
 
 # Exemplificando história de usuário
-![diagrama caso de uso matricula-coordenador](https://user-images.githubusercontent.com/16765105/47111784-dcd1da80-d22a-11e8-8b01-c3b22e2c6bf9.png)
+![diagrama caso de uso matricula-coordenador atualizado](https://user-images.githubusercontent.com/16765105/48033171-68130180-e141-11e8-8ae7-c4025fa24685.png)
 
 # Configuração de Branchs e Commits
 
