@@ -4,9 +4,9 @@ Nesta sprint serão priorizadas as features relacionadas ao formulário, como de
 
 Os papéis decididos para a sprint 2 foram:
 
-* Artur -> Scrum Master
-* Gabriel -> Desenvolvedor
-* Igor -> Desenvolvedor
-* Khalil -> Desenvolvedor
-* Lucas -> Desenvolvedor
-* Matheus -> Desenvolvedor
+* Artur -> Scrum Master; 
+* Gabriel -> Desenvolvedor; #80 #79
+* Igor -> Desenvolvedor; #33 #36
+* Khalil -> Desenvolvedor; #74 #75
+* Lucas -> Desenvolvedor; #54
+* Matheus -> Desenvolvedor; #36 #39
