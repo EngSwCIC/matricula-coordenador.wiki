@@ -5,8 +5,8 @@ Nesta sprint serão priorizadas as features relacionadas à criação dos avisos
 Os papéis decididos para a sprint 4 foram:
 
 * Artur -> Desenvolvedor
-* Gabriel -> Desenvolvedor
+* Gabriel -> Scrum Master
 * Igor -> Desenvolvedor
 * Khalil -> Desenvolvedor
 * Lucas -> Desenvolvedor
-* Matheus -> Scrum Master
+* Matheus -> Desenvolvedor
