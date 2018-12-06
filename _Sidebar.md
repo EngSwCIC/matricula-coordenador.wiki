@@ -24,11 +24,6 @@
 * [Planejamento](Sprint3-Planejamento)
 * [Resultados](Sprint3-Resultados)
 
-## Sprint 4
-
-* [Planejamento](Sprint4-Planejamento)
-* [Resultados](Sprint4-Resultados)
-
 ## Sprint N
 
 * [Planejamento](SprintN-Planejamento)
