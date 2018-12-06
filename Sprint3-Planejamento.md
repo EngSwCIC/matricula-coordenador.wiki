@@ -5,9 +5,9 @@ Nesta sprint serão priorizadas as features relacionadas à fila, em que o aluno
 
 Os papéis decididos para a sprint 3 foram:
 
-* Artur -> Desenvolvedor #41, #44, #45, #46, #48
-* Gabriel -> Desenvolvedor #92
-* Igor -> Desenvolvedor 
-* Khalil -> Desenvolvedor 
-* Lucas -> Desenvolvedor #50, #51, #52 e #54
+* Artur -> Desenvolvedor #41, #44, testes
+* Gabriel -> Desenvolvedor #39, #36, #92, testes
+* Igor -> Desenvolvedor #34, #37, #38, testes
+* Khalil -> Desenvolvedor #45, #46, #48, testes
+* Lucas -> Desenvolvedor #50, #51, #52, #54, testes
 * Matheus -> Scrum Master
