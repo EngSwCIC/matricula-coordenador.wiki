@@ -14,6 +14,9 @@
 * [Planejamento](Sprint1-Planejamento)
 * [Resultados](Sprint1-Resultados)
 
+## [2019.1 - Grupo 1]
+* [Sprint 1](2019.1-Grupo-Sprint-1)
+
 ## Sprint 2
 
 * [Planejamento](Sprint2-Planejamento)
