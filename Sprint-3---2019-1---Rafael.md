@@ -16,3 +16,13 @@
 ![Models_brief](https://raw.githubusercontent.com/EngSwCIC/matricula-coordenador/entrega/doc/models_brief.svg)
 
 ![Models_complete](https://raw.githubusercontent.com/EngSwCIC/matricula-coordenador/entrega/doc/models_complete.svg)
+
+# Comandos para as features
+
+`cucumber features/estudantes/visualizar_informacao_fila.feature`
+
+`saikuro -c -i app/ -y 0 -w 10 -e 20 -o doc/saikuro`
+
+`flog app/`
+
+`rdoc app/`
