@@ -8,12 +8,22 @@
 
 ## Diagramas
 ### Diagramas de Controller
+
+Resumo
+
 ![Controllers_brief](https://raw.githubusercontent.com/EngSwCIC/matricula-coordenador/entrega/doc/controllers_brief.svg)
+
+Completo
 
 ![Controllers_complete](https://raw.githubusercontent.com/EngSwCIC/matricula-coordenador/entrega/doc/controllers_complete.svg)
 
 ### Diagramas de Model
+
+Resumo
+
 ![Models_brief](https://raw.githubusercontent.com/EngSwCIC/matricula-coordenador/entrega/doc/models_brief.svg)
+
+Completo
 
 ![Models_complete](https://raw.githubusercontent.com/EngSwCIC/matricula-coordenador/entrega/doc/models_complete.svg)
 
