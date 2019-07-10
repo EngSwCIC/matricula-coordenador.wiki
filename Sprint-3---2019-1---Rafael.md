@@ -6,5 +6,12 @@
 2 - Como um aluno, eu quero ver minha posição na fila de atendimento de um coordenador
 
 ## Diagramas
+### Diagramas de Controller
+![Controllers_brief](https://raw.githubusercontent.com/EngSwCIC/matricula-coordenador/entrega/doc/controllers_brief.svg)
 
 ![Controllers_complete](https://raw.githubusercontent.com/EngSwCIC/matricula-coordenador/entrega/doc/controllers_complete.svg)
+
+### Diagramas de Model
+![Models_brief](https://raw.githubusercontent.com/EngSwCIC/matricula-coordenador/entrega/doc/models_brief.svg)
+
+![Models_complete](https://raw.githubusercontent.com/EngSwCIC/matricula-coordenador/entrega/doc/models_complete.svg)
