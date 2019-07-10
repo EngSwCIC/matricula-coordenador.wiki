@@ -3,6 +3,7 @@
 ## Features
 
 1 - Como um aluno, eu quero entrar na fila de atendimento de um coordenador
+
 2 - Como um aluno, eu quero ver minha posição na fila de atendimento de um coordenador
 
 ## Diagramas
